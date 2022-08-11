@@ -25,7 +25,7 @@
 | Spax screw 3 x 25 (might be replaced by Spax 3 x 16) | 26 | [Hornbach](https://www.hornbach.de/shop/JD79-Spanplattenschraube-3x25-mm-galv-verzinkt-gelb-chromatiert-200-Stueck/3834786/artikel.html)|
 | Spax 4 x 25 | 2 | [Hornbach](https://www.hornbach.de/shop/JD79-Spanplattenschraube-4x25-mm-galv-verzinkt-gelb-chromatiert-200-Stueck/3834801/artikel.html)|
 | Bolt loop | 1 | [Hornbach](https://www.hornbach.de/shop/Schlaufe-fuer-Riegel-15-x-49-mm-Galv-gelb-verzinkt/2880913/artikel.html)|
-| Weatherproof wires box | 1 | https://www.hellweg.de/sicherheitsbox-ip44-orange/572823 |
+| Weatherproof wires box | 1 | [Hellweg](https://www.hellweg.de/sicherheitsbox-ip44-orange/572823) |
 | Roofing felt | about 18 x 40 cm | e.g. [Hornbach](https://www.hornbach.de/shop/Quandt-Bitumen-Dachpappe-Qualitekt-333-gr-m-besandet-10-x-1-m-Rolle-10-m/258026/artikel.html)|
 | Plexiglas | 30 x 30 mm | [Hornbach](https://www.hornbach.de/shop/Hobbyglas-2x250x500-mm-glatt-klar/1477798/artikel.html)|
 | PVC foam sheet, 2 mm thick (optional) | ~ 15 x 150 mm | [Distrelec](https://www.distrelec.de/en/pvc-foam-sheet-980mm-700kg-1000n-mm-no-brand-pvc-kmatex-weiss980x500x2mm/p/14821877?origPos=3&trackQuery=hartschaumplatte&pos=3&origPageSize=50&track=true)|

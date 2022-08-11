@@ -83,6 +83,10 @@ In this step you will add a hole to put cables through it and a hole to attach t
 
 Drill two holes in the back panel, where you want to attach the mount (e.g. bolt loop) later.
 
+## Prepare hole for strain gauge
+
+TODO
+
 ## Building the perch
 
 TODO

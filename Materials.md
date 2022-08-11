@@ -80,7 +80,7 @@ In this step you will add a hole to put cables through it and a hole to attach t
 TODO
 
 ## Cutting components
-Cut the roofing felt, plexiglas and foam sheet (or whatever material you want to use to protect the fodder from falling down) to the sizes mentioned in the list of materials.
+Cut the **roofing felt**, **plexiglas** and **foam sheet** (or whatever material you want to use to protect the fodder from falling down) to the sizes mentioned in the list of materials.
 
 ## 3D-print camera mount
 * Print the camera mount with a 3D printer

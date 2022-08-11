@@ -53,3 +53,5 @@
 |![front_zeichnung_screenshot](https://user-images.githubusercontent.com/46532815/184132317-07572fe4-2ee4-40a9-ad3b-8cd235633f1c.JPG)|![side_zeichnung_screenshot](https://user-images.githubusercontent.com/46532815/184132482-99943218-e0ae-4111-8001-f5e825d4ac98.JPG)|
 
 
+[//]: # "TODO: add list of tools"
+[//]: # "TODO: add images of materials"

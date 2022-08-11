@@ -59,6 +59,14 @@
 
 # Preparations
 
+## Drill holes in side panels
+
+Take one fo the side panels and drill **holes with a diamter of 3.3 mm** at the spots as depicted in the image below. 
+
+**Important**: The holes near to the edges of the panel need to be drilled with a distance of 4.5 mm to the edge. 
+
+[//]: # "TODO: add image with position of holes"
+
 ## Drill holes in bottom panel
 In this step you will add a hole to put cables through it and a hole to attach the strain gauge
 

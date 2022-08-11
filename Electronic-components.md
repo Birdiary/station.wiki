@@ -36,7 +36,7 @@ Material: M5 bolt
 Bolt the strain gauge to the bottom panel. 
 
 ### 2.
-Material: 20 cm dupont cable
+Material: 4 x 10 cm dupont cable
 
 Connect the weight sensor to the Raspberry Pi as follows:
 
@@ -51,10 +51,23 @@ Material: Spax 3 x 25
 Screw the perch to the strain gauge.
 
 ## DHT22 (Temperature and Humidity)
-Material: 20 dupont cable
+Material: 3 x 20 cm dupont cable
 
 Connect the sensor to the Raspberry Pi as follows:
 
 * "+" -> Port 1 (3.3 V)
 * Out -> Port 36 (GPIO 16)
 * "-" -> Port 9 (GND)
+
+## Microphone
+Material: 6 x 20 cm dupont cable
+
+Connect the sensor to the Raspberry Pi as follows:
+
+* SEL -> Port 39 (GND)
+* LRCL -> Port 35 (GPIO 19)
+* OUT -> Port 38 (GPIO 20)
+* CLK -> Port 12 (GPIO 18)
+* GND -> Port 30 (GND) 
+* 3V -> Port 17 (3,3 V)
+

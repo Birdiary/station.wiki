@@ -1,0 +1,1 @@
+# Steps of assembling wood panels

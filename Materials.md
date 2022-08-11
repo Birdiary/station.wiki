@@ -33,3 +33,23 @@
 | Solder | as required | |
 | Mounting adhesive | as required | |
 | Paint | as required | |
+
+# Wood component dimensions
+
+* Side panel (2 x): 345 x 190 mm (with 45° cut, see sketch below)
+* Front panel: 120 x 190 mm (with hole for the camera, see sketch below)
+* Back panel: 120 x 250 mm
+* Bottom panel: 120 x 180 mm
+* Silo bottom: 120 x 135 mm
+* Interior panel: 120 x 210 mm
+* Roof front: 150 x 200 mm
+* Roof back: 150 x 155 mm
+* Bar (3 x): 120 x 25 mm
+
+
+## Sketches
+|Front sketch|Side sketch|
+|---|---|
+|![front_zeichnung_screenshot](https://user-images.githubusercontent.com/46532815/184132317-07572fe4-2ee4-40a9-ad3b-8cd235633f1c.JPG)|![side_zeichnung_screenshot](https://user-images.githubusercontent.com/46532815/184132482-99943218-e0ae-4111-8001-f5e825d4ac98.JPG)|
+
+

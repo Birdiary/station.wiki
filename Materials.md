@@ -29,3 +29,7 @@
 | Roofing felt | about 18 x 40 cm | e.g. [Hornbach](https://www.hornbach.de/shop/Quandt-Bitumen-Dachpappe-Qualitekt-333-gr-m-besandet-10-x-1-m-Rolle-10-m/258026/artikel.html)|
 | Plexiglas | 30 x 30 mm | [Hornbach](https://www.hornbach.de/shop/Hobbyglas-2x250x500-mm-glatt-klar/1477798/artikel.html)|
 | PVC foam sheet, 2 mm thick (optional) | ~ 15 x 150 mm | [Distrelec](https://www.distrelec.de/en/pvc-foam-sheet-980mm-700kg-1000n-mm-no-brand-pvc-kmatex-weiss980x500x2mm/p/14821877?origPos=3&trackQuery=hartschaumplatte&pos=3&origPageSize=50&track=true)|
+| Staples | ~ 30 | |
+| Solder | as required | |
+| Mounting adhesive | as required | |
+| Paint | as required | |

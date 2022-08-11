@@ -75,6 +75,10 @@ In this step you will add a hole to put cables through it and a hole to attach t
 
 [//]: # "TODO: add image of bottom"
 
+## Drill holes in back panel
+
+Drill two holes in the back panel, where you want to attach the mount (e.g. bolt loop) later.
+
 ## Building the perch
 
 TODO

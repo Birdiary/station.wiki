@@ -55,3 +55,27 @@
 
 [//]: # "TODO: add list of tools"
 [//]: # "TODO: add images of materials"
+
+
+# Preparations
+
+## Drill holes in bottom panel
+In this step you will add a hole to put cables through it and a hole to attach the strain gauge
+
+* About 10 mm apart from one of the shorter sides of the bottom panel (120 x 180 mm), drill a hole with a diameter of 5 mm centrally (60 mm apart from both sides)
+* About 70 mm furhter to the middel from this whole, drill two holes with 8 mm diameter each, next to each other. Connect them with some furhter drilling or filing, so that the cables (especially the USB-C cable from the power adapter) fit through.
+
+[//]: # "TODO: add image of bottom"
+
+## Building the perch
+
+TODO
+
+## Cutting components
+Cut the roofing felt, plexiglas and foam sheet (or whatever material you want to use to protect the fodder from falling down) to the sizes mentioned in the list of materials.
+
+## 3D-print camera mount
+* Print the camera mount with a 3D printer
+* Drill a M2 thread in the 4 holes of the mount (if you have nothing to drill it you can also use other methods to fixate the camera later, like with some glue)
+
+[//]: # "TODO: add file for 3D print, here and / or in material list"

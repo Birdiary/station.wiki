@@ -1,9 +1,31 @@
 # List
 
 | Component | Quantity | (German) Shop |
-| --- | --- | --- ||
+| --- | --- | --- |
 | Raspberry Pi 4 Computer Modell B, 2GB Elementary Kit | 1 | [BerryBase](https://www.berrybase.de/en/raspberry-pi-4-computer-modell-b-2gb-elementary-kit?c=2383) |
 | 32GB memory card | 1 | [BerryBase](https://www.berrybase.de/en/sandisk-extreme-micro-sdhc-a1-uhs-i-u3-speicherkarte-43-adapter-32gb) |
 | Raspberry Pi Camera Module 8MP v2 | 1 | [BerryBase](https://www.berrybase.de/en/raspberry-pi-camera-module-8mp-v2) |
 | Flex Cable for Raspberry Pi Camera 0.5 m | 1 | [BerryBase](https://www.berrybase.de/en/flexkabel-f-252-r-raspberry-pi-kameramodul/display?number=RPIC-FLEX-50)|
-|Strain gauge | 1 | [BerryBase](https://www.berrybase.de/dehnungsmessstreifen-w-228-gezelle-1kg)|
+|Strain gauge | 1 | [BerryBase](https://www.berrybase.de/en/dehnungsmessstreifen-w-228-gezelle-1kg)|
+| Weight Sensor HX711 | 1 | [BerryBase](https://www.berrybase.de/en/hx711-24-bit-a/d-gewichtssensor) |
+| Digital Microphone | 1 | [BerryBase](https://www.berrybase.de/en/adafruit-i2s-mems-mikrofon-breakout-sph0645lm4h) |
+| Digital Temperature and Humidity sensor DHT22 | 1 | [BerryBase](https://www.berrybase.de/dht22-digitaler-temperatur-und-luftfeuchtessensor-mit-breakout-board-jumperkabeln-40-f-f-41)|
+| Micro HDMI Adapter | 1 | [BerryBase](https://www.berrybase.de/micro-hdmi-adapterkabel-d-stecker-a-buchse-15cm-schwarz)|
+| Dupont Cable Female - Female 20 cm | 9 | [BerryBase](https://www.berrybase.de/40pin-jumper/dupont-kabel-female-150-female-trennbar?number=DUPK-40-FF-20) |
+| Dupont Cable Female - Female 10 cm | 4 | [BerryBase](https://www.berrybase.de/40pin-jumper/dupont-kabel-female-150-female-trennbar)|
+| Camera Mount | 1 | 3D-Print (File will be published soon) |
+| Filament for 3D print | | e.g. [3DJake](https://www.3djake.de/extrudr/green-tec-pro-carbon?sai=5263) |
+| Wood, multiplex plate 9 mm | ~ 0,5 m² | [Hornbach](https://www.hornbach.de/shop/Multiplexplatte-Birke-BB-WG-1250x2500x9-mm-Zuschnitt-online-reservierbar/7141310/artikel.html) |
+| Wood for perch 12 mm thick | ~ 20 cm | [Hornbach](https://www.hornbach.de/shop/Riffelstab-Konsta-Buche-roh-12-mm-L1000-mm/5485769/artikel.html) |
+| M2 x 6 bolt (optional) | 2 | [Distrelec](https://www.distrelec.de/de/kreuzschlitzschrauben-maschine-flachkopf-phillips-ph1-m2-6mm-packung-100-stueck-rnd-components-rnd-610-00443/p/30172678)|
+| bolt to screw the mount, e.g. M4 (depending on the mount) + nut | 2 | [Hornbach](https://www.hornbach.de/shop/Linsenkopfschraube-m-Kreuzschlitz-DIN-7985-4x20-mm-Edelstahl-A2-100-Stueck/5217746/artikel.html) | 
+| M5 x 20 bolt | 1 | [Hornbach](https://www.hornbach.de/shop/Linsenkopfschraube-4-8-m-Kreuzschlitz-DIN-7985-5x20-mm-galv-verzinkt-100-Stueck/3831276/artikel.html)|
+| M5 washer | 4 | [Hornbach](https://www.hornbach.de/shop/Unterlegscheibe-DIN-125-5-3-mm-Edelstahl-A2-100-Stueck/3836693/artikel.html)|
+| Spax screw 3 x 16 | min. 4 | [Hornbach](https://www.hornbach.de/shop/JD79-Spanplattenschraube-3x16-mm-galv-verzinkt-gelb-chromatiert-200-Stueck/3834784/artikel.html)|
+| Spax screw 3 x 25 (might be replaced by Spax 3 x 16) | 26 | [Hornbach](https://www.hornbach.de/shop/JD79-Spanplattenschraube-3x25-mm-galv-verzinkt-gelb-chromatiert-200-Stueck/3834786/artikel.html)|
+| Spax 4 x 25 | 2 | [Hornbach](https://www.hornbach.de/shop/JD79-Spanplattenschraube-4x25-mm-galv-verzinkt-gelb-chromatiert-200-Stueck/3834801/artikel.html)|
+| Bolt loop | 1 | [Hornbach](https://www.hornbach.de/shop/Schlaufe-fuer-Riegel-15-x-49-mm-Galv-gelb-verzinkt/2880913/artikel.html)|
+| Weatherproof wires box | 1 | https://www.hellweg.de/sicherheitsbox-ip44-orange/572823 |
+| Roofing felt | about 18 x 40 cm | e.g. [Hornbach](https://www.hornbach.de/shop/Quandt-Bitumen-Dachpappe-Qualitekt-333-gr-m-besandet-10-x-1-m-Rolle-10-m/258026/artikel.html)|
+| Plexiglas | 30 x 30 mm | [Hornbach](https://www.hornbach.de/shop/Hobbyglas-2x250x500-mm-glatt-klar/1477798/artikel.html)|
+| PVC foam sheet, 2 mm thick (optional) | ~ 15 x 150 mm | [Distrelec](https://www.distrelec.de/en/pvc-foam-sheet-980mm-700kg-1000n-mm-no-brand-pvc-kmatex-weiss980x500x2mm/p/14821877?origPos=3&trackQuery=hartschaumplatte&pos=3&origPageSize=50&track=true)|

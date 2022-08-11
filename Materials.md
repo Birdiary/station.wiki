@@ -65,6 +65,10 @@ Take one fo the side panels and drill **holes with a diamter of 3.3 mm** at the 
 
 **Important**: The holes near to the edges of the panel need to be drilled with a distance of 4.5 mm to the edge. 
 
+You can use the first side as stencil to drill the holes at the same spots on the second side. Ohterwise you can do it again like with the first side. 
+
+To better fit the screws later you should countersink the holes. Make sure you make the sinks inverted on the both sides.
+
 [//]: # "TODO: add image with position of holes"
 
 ## Drill holes in bottom panel

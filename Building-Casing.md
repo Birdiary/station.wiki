@@ -33,7 +33,7 @@ Fastening the screws make sure the parts are positioned tight to each other and 
 
 | Before | After |
 |---|---|
-|![Zusammenbau_3_0](https://user-images.githubusercontent.com/46532815/184622714-b0a228b2-76f5-43aa-818a-3c9cfdee425b.JPG)|![Uploading Zusammenbau_3_1.JPG…]()|
+|![Zusammenbau_3_0](https://user-images.githubusercontent.com/46532815/184622714-b0a228b2-76f5-43aa-818a-3c9cfdee425b.JPG)|![Zusammenbau_3_1](https://user-images.githubusercontent.com/46532815/184634682-5a7475e9-36e8-4c7a-b2f0-8332ea7b619d.JPG)|
 
 ### 4. Front panel
 
@@ -51,7 +51,9 @@ Make sure you put the screws in the middle of the panels.
 |![Zusammenbau_5_0](https://user-images.githubusercontent.com/46532815/184623806-4e10624b-086c-457a-a9fe-375a9aff44d5.JPG)|![Zusammenbau_5_1](https://user-images.githubusercontent.com/46532815/184623825-2c111927-eb4c-4bd1-995b-c68f817b42a5.JPG)|
 
 ### 6. Interior panel
-
+| Before | After |
+|---|---|
+||![Zusammenbau_6_1](https://user-images.githubusercontent.com/46532815/184634827-b3e36ead-546d-4115-8fce-7464a02fe2ba.JPG)|
 
 
 
@@ -63,17 +65,29 @@ Make sure you put the screws in the middle of the panels.
 
 On one of the slightly shorter sides of the panel drill two holes in a distance of 4.5 mm to the edge.
 
+| Before | After |
+|---|---|
+|![Roof_short](https://user-images.githubusercontent.com/46532815/184635454-15c34ee2-fa54-4e65-80b3-d9b74b6d3de4.JPG)|![Roof_short_drilled](https://user-images.githubusercontent.com/46532815/184635471-05c16f59-eb5d-435b-aee9-d7fcf7092980.JPG)|
+
+
 #### 1.2 Bars
 
 In the two wood bars, in each drill two holes in a sufficient distance to each other. 
 
-### 2. Screw panels together
+| Before | After |
+|---|---|
+|![Roof_bar_single](https://user-images.githubusercontent.com/46532815/184635681-946383d4-3b3c-4bb5-8236-8844e932cb4c.JPG)|![Roof_bar_single_drilled](https://user-images.githubusercontent.com/46532815/184635688-dad72db6-f952-4eb5-8ffb-6b4a5dfdb76e.JPG)|
 
 
-### 3. Attach bars
+### 2. Screw panels together and attach bars
 
-**! Screws: Spax 3 x _16_**
+To fit the roof to the casing, screw the bars to the inside of the roof. Take care to put the bars in the middle of the roof and not to far at the front or back. They should fit inside the casing. 
 
-To fit the roof to the casing screw the bars on the inside of the roof. Take care to put the bars in the middle of the roof and not to far at the front or back. They should fit inside the casing. 
+| Before | In between | After |
+|---|---|---|
+|![Roof_both_indiviual](https://user-images.githubusercontent.com/46532815/184635749-1687edb5-5dfd-4991-8f97-46cd7cf7faa0.JPG)|![IMG_2550](https://user-images.githubusercontent.com/46532815/184636033-4092133f-038c-4843-ad6b-3891a6ba315e.JPG)|![IMG_2552](https://user-images.githubusercontent.com/46532815/184636055-608f166e-4abd-4873-8f2c-096322c92bac.JPG)|
+|Use **long screws** (Spax 3 x 25)|Use **short screws** (Spax 3 x 16)
+
+
 
 

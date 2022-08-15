@@ -19,14 +19,27 @@ Fastening the screws make sure the parts are positioned tight to each other and 
 ### 1. Back panel
 - Drill holes for (wall) mounting
 
+| Before | After |
+|---|---|
+|![Zusammenbau_1_0](https://user-images.githubusercontent.com/46532815/184622093-96a9df28-09c5-4b41-8212-9822f3c9caad.JPG) | ![Zusammenbau_1_1](https://user-images.githubusercontent.com/46532815/184622111-20b33bc4-49c3-42be-8ba2-97a92ff07338.JPG)|
+
 ### 2. Bottom panel
 
+| Before | After |
+|---|---|
+|![Zusammenbau_2_0](https://user-images.githubusercontent.com/46532815/184622303-390b1655-186e-4d3e-acec-50bd69869f99.JPG)|![Zusammenbau_2_1](https://user-images.githubusercontent.com/46532815/184622643-996a304d-2ac4-46f0-81c5-39f5f1a1fc7e.JPG)|
 
 ### 3. Strain gauge bar
 
+| Before | After |
+|---|---|
+|![Zusammenbau_3_0](https://user-images.githubusercontent.com/46532815/184622714-b0a228b2-76f5-43aa-818a-3c9cfdee425b.JPG)|![Uploading Zusammenbau_3_1.JPG…]()|
 
 ### 4. Front panel
 
+| Before | Result |
+|---|---|
+||![Zusammenbau_4_1](https://user-images.githubusercontent.com/46532815/184623318-93ccafac-6697-4542-9f41-a587695c34db.JPG)|
 
 ### 5. Silo bottom
 #### Attention
@@ -34,6 +47,10 @@ Make sure you put the screws in the middle of the panels.
 **Hint**: If you used multiplex plates as wood you can look through the hole in the side panel and see the stripes of the wood and use them as an indicator.
 
 ### 6. Interior panel
+
+| Before | After |
+|---|---|
+|![Zusammenbau_5_0](https://user-images.githubusercontent.com/46532815/184623806-4e10624b-086c-457a-a9fe-375a9aff44d5.JPG)|![Zusammenbau_5_1](https://user-images.githubusercontent.com/46532815/184623825-2c111927-eb4c-4bd1-995b-c68f817b42a5.JPG)|
 
 
 ## Roof

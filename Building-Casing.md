@@ -17,7 +17,7 @@ Fastening the screws make sure the parts are positioned tight to each other and 
 **Screws** to use: Spax 3 x 25
 
 ### 1. Back panel
-
+- Drill holes for (wall) mounting
 
 ### 2. Bottom panel
 

@@ -86,9 +86,13 @@ To fit the roof to the casing, screw the bars to the inside of the roof. Take ca
 | Before | In between | After |
 |---|---|---|
 |![Roof_both_indiviual](https://user-images.githubusercontent.com/46532815/184636691-3f6c7b52-180b-492b-a1eb-ac8990137efc.JPG)|![Roof_bars_single](https://user-images.githubusercontent.com/46532815/184636709-332d12ea-26a7-42c3-9c2f-48e28fa56c54.JPG)|![Roof_inner](https://user-images.githubusercontent.com/46532815/184636715-b38ce2f1-d18e-4251-9676-0695ddbac1ee.JPG)|
+|Use **long screws** (Spax 3 x 25)|Use **short screws** (Spax 3 x 16)||
 
+### 3. Staple roofing felt
 
-|Use **long screws** (Spax 3 x 25)|Use **short screws** (Spax 3 x 16)
+| Before | After |
+|---|---|
+
 
 
 

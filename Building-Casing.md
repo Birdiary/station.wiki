@@ -46,11 +46,13 @@ Fastening the screws make sure the parts are positioned tight to each other and 
 Make sure you put the screws in the middle of the panels.
 **Hint**: If you used multiplex plates as wood you can look through the hole in the side panel and see the stripes of the wood and use them as an indicator.
 
-### 6. Interior panel
-
 | Before | After |
 |---|---|
 |![Zusammenbau_5_0](https://user-images.githubusercontent.com/46532815/184623806-4e10624b-086c-457a-a9fe-375a9aff44d5.JPG)|![Zusammenbau_5_1](https://user-images.githubusercontent.com/46532815/184623825-2c111927-eb4c-4bd1-995b-c68f817b42a5.JPG)|
+
+### 6. Interior panel
+
+
 
 
 ## Roof

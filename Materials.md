@@ -82,7 +82,7 @@ In this step you will add a hole to put cables through it and a hole to attach t
 
 |Before | After|
 |---|---|
-|![Boden_vorher](https://user-images.githubusercontent.com/46532815/185092703-32acfc05-1cc2-4914-b868-952d1a550815.JPG)|![Boden_nachher_maße_small](https://user-images.githubusercontent.com/46532815/185090143-9e24c338-3bf5-4e21-b972-185263312d1d.png)|
+|<img src="https://user-images.githubusercontent.com/46532815/185092703-32acfc05-1cc2-4914-b868-952d1a550815.JPG" height="600">|<img src="https://user-images.githubusercontent.com/46532815/185090143-9e24c338-3bf5-4e21-b972-185263312d1d.png" height="600">|
 
 
 [//]: # "TODO: add image of bottom"
@@ -105,7 +105,7 @@ Steps:
 
 | After step 1 | After last step |
 |---|---|
-|![Perch_before](https://user-images.githubusercontent.com/46532815/185092208-6c8f3bf0-0cd2-4900-ab79-f03899a7a4bc.JPG)|![Perch_afterwards](https://user-images.githubusercontent.com/46532815/185092254-4df33786-8987-434c-b067-68420e5a2541.JPG)|
+|<img src="https://user-images.githubusercontent.com/46532815/185092208-6c8f3bf0-0cd2-4900-ab79-f03899a7a4bc.JPG" height="400">|<img src="https://user-images.githubusercontent.com/46532815/185092254-4df33786-8987-434c-b067-68420e5a2541.JPG" height="400">|
 
 
 ## Cutting components

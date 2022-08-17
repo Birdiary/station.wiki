@@ -6,8 +6,7 @@ Solder the pin strip (probably enclosed) to the microphone.
 
 Result:
 
-![Micro](https://user-images.githubusercontent.com/46532815/185103169-48143527-d570-44e3-a9c3-44e75001ce46.JPG)
-
+<img src="https://user-images.githubusercontent.com/46532815/185103169-48143527-d570-44e3-a9c3-44e75001ce46.JPG" height="500">
 
 
 ## Solder weight sensor
@@ -53,7 +52,7 @@ Material: Spax 3 x 25
 
 Screw the perch to the strain gauge.
 
-Result of step 1 and 2:
+Result of steps 1 and 2:
 
 ![Waage_attached](https://user-images.githubusercontent.com/46532815/185103398-1d2f4c39-12bc-4cff-88b3-54ae4b834d80.JPG)
  

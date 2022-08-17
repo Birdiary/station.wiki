@@ -92,7 +92,7 @@ To fit the roof to the casing, screw the bars to the inside of the roof. Take ca
 
 | Before | After |
 |---|---|
-
+||![Roof_with_felt](https://user-images.githubusercontent.com/46532815/185097506-4f9d9c47-dd95-4f65-9d12-850835f95eaf.JPG)|
 
 
 

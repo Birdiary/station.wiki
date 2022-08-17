@@ -69,10 +69,7 @@ You can use the first side as stencil to drill the holes at the same spots on th
 
 To better fit the screws later you should **countersink** the holes. Make sure you make the sinks inverted on the both sides.
 
-|Before | After|
-|---|---|
-|![Sidepanle_raw](https://user-images.githubusercontent.com/46532815/185089031-37f5051d-7816-41f3-a6e5-356eb0d3a270.JPG)|![Seitenwand_Löcher_Maße](https://user-images.githubusercontent.com/46532815/185089076-5ae90323-8b2e-44a4-9e33-ae34cffb5e6b.jpg)|
-
+![Seitenwand_Löcher_Maße](https://user-images.githubusercontent.com/46532815/185089076-5ae90323-8b2e-44a4-9e33-ae34cffb5e6b.jpg)
 
 
 [//]: # "TODO: add image with position of holes"
@@ -83,7 +80,9 @@ In this step you will add a hole to put cables through it and a hole to attach t
 * About 10 mm apart from one of the shorter sides of the bottom panel (120 x 180 mm), drill a hole with a diameter of 5 mm centrally (60 mm apart from both sides)
 * About 70 mm furhter to the middel from this whole, drill two holes with 8 mm diameter each, next to each other. Connect them with some furhter drilling or filing, so that the cables (especially the USB-C cable from the power adapter) fit through.
 
-![Boden_nachher_maße_small](https://user-images.githubusercontent.com/46532815/185090143-9e24c338-3bf5-4e21-b972-185263312d1d.png)
+|Before | After|
+|---|---|
+|![Boden_vorher](https://user-images.githubusercontent.com/46532815/185092703-32acfc05-1cc2-4914-b868-952d1a550815.JPG)|![Boden_nachher_maße_small](https://user-images.githubusercontent.com/46532815/185090143-9e24c338-3bf5-4e21-b972-185263312d1d.png)|
 
 
 [//]: # "TODO: add image of bottom"

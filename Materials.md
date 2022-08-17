@@ -69,6 +69,12 @@ You can use the first side as stencil to drill the holes at the same spots on th
 
 To better fit the screws later you should **countersink** the holes. Make sure you make the sinks inverted on the both sides.
 
+|Before | After|
+|---|---|
+|![Sidepanle_raw](https://user-images.githubusercontent.com/46532815/185089031-37f5051d-7816-41f3-a6e5-356eb0d3a270.JPG)|![Seitenwand_Löcher_Maße](https://user-images.githubusercontent.com/46532815/185089076-5ae90323-8b2e-44a4-9e33-ae34cffb5e6b.jpg)|
+
+
+
 [//]: # "TODO: add image with position of holes"
 
 ## Drill holes in bottom panel
@@ -76,6 +82,9 @@ In this step you will add a hole to put cables through it and a hole to attach t
 
 * About 10 mm apart from one of the shorter sides of the bottom panel (120 x 180 mm), drill a hole with a diameter of 5 mm centrally (60 mm apart from both sides)
 * About 70 mm furhter to the middel from this whole, drill two holes with 8 mm diameter each, next to each other. Connect them with some furhter drilling or filing, so that the cables (especially the USB-C cable from the power adapter) fit through.
+
+![Boden_nachher_maße_small](https://user-images.githubusercontent.com/46532815/185090143-9e24c338-3bf5-4e21-b972-185263312d1d.png)
+
 
 [//]: # "TODO: add image of bottom"
 
@@ -89,7 +98,16 @@ TODO
 
 ## Building the perch
 
-TODO
+Material: Wooden staff, screw, glue
+Steps: 
+1. Cut wood in two pieces: one ~ 6 cm long, the other ~ 5 cm with one side cut at 45 degree
+2. Drill a hole in the middle of the longer piece
+3. Screw the longer piece to the straight side of the shorter piece and (if available) add some glue
+
+| After step 1 | After last step |
+|---|---|
+|![Perch_before](https://user-images.githubusercontent.com/46532815/185092208-6c8f3bf0-0cd2-4900-ab79-f03899a7a4bc.JPG)|![Perch_afterwards](https://user-images.githubusercontent.com/46532815/185092254-4df33786-8987-434c-b067-68420e5a2541.JPG)|
+
 
 ## Cutting components
 Cut the **roofing felt**, **plexiglas** and **foam sheet** (or whatever material you want to use to protect the fodder from falling down) to the sizes mentioned in the list of materials.

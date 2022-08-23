@@ -112,7 +112,7 @@ Steps:
 Cut the **roofing felt**, **plexiglas** and **foam sheet** (or whatever material you want to use to protect the fodder from falling down) to the sizes mentioned in the list of materials.
 
 ## 3D-print camera mount
-* Print the camera mount with a 3D printer
+* Print the [camera mount](https://github.com/Birdiary/station/blob/main/files/Cam_Support.stl) with a 3D printer
 * Drill a M2 thread in the 4 holes of the mount (if you have nothing to drill it you can also use other methods to fixate the camera later, like with some glue)
 
 [//]: # "TODO: add file for 3D print, here and / or in material list"

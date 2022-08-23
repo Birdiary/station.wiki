@@ -81,7 +81,7 @@ With two screws (Spax 4 x 16), screw the camera with its case on the hole of the
 When you have installed and connected everything correctly, after restarting your Raspberry Pi you should see a terminal starting automatically and showing you weight values. The values probably do not make any sense and are for example around minus some thousand. To calibrate the scale, it is necessary to use a something you know the weight of, that you can hang on the perch. Ideally it has a weight around 500 gramm (Assuming you use the 1 kg straine gauge). 
 
 1. Hang the weight on the perch
-2. Wait until the weight in the terminal level off at a constant value
+2. Wait until the weight in the terminal levels off at a constant value
 3. Open the `config.yaml` file (`home/pi/station/config.yaml`)
 4. Change the following values:
   * `Calibration weight`: The weight of the object you hang on the perch

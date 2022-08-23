@@ -1,4 +1,4 @@
-### Home
+### [Home](github.com/Birdiary/station/wiki)
 ### 1. [Materials and Preparations](github.com/Birdiary/station/wiki/Materials)
 ### 2. [Build the casing](https://github.com/Birdiary/station/wiki/Building-Casing) 
 ### 3. [Wire electrics](github.com/Birdiary/station/wiki/Electronic-components)

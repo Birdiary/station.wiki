@@ -13,7 +13,7 @@
 | Micro HDMI Adapter | 1 | [BerryBase](https://www.berrybase.de/micro-hdmi-adapterkabel-d-stecker-a-buchse-15cm-schwarz)|
 | Dupont Cable Female - Female 20 cm | 9 | [BerryBase](https://www.berrybase.de/40pin-jumper/dupont-kabel-female-150-female-trennbar?number=DUPK-40-FF-20) |
 | Dupont Cable Female - Female 10 cm | 4 | [BerryBase](https://www.berrybase.de/40pin-jumper/dupont-kabel-female-150-female-trennbar)|
-| Camera Mount | 1 | 3D-Print (File will be published soon) |
+| Camera Mount | 1 | [3D-Print](https://github.com/Birdiary/station/blob/main/files/Cam_Support.stl) |
 | Filament for 3D print | | e.g. [3DJake](https://www.3djake.de/extrudr/green-tec-pro-carbon?sai=5263) |
 | Wood, multiplex plate 9 mm | ~ 0,5 m² | [Hornbach](https://www.hornbach.de/shop/Multiplexplatte-Birke-BB-WG-1250x2500x9-mm-Zuschnitt-online-reservierbar/7141310/artikel.html) |
 | Wood for perch 12 mm thick | ~ 20 cm | [Hornbach](https://www.hornbach.de/shop/Riffelstab-Konsta-Buche-roh-12-mm-L1000-mm/5485769/artikel.html) |

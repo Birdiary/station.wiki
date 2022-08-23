@@ -84,8 +84,8 @@ When you have installed and connected everything correctly, after restarting you
 2. Wait until the weight in the terminal level off at a constant value
 3. Open the `config.yaml` file (`home/pi/station/config.yaml`)
 4. Change the following values:
-4.1 `Calibration weight`: The weight of the object you hang on the perch
-4.2 `Terminal weight`: The 'constant' weight value shown in the terminal
+  * `Calibration weight`: The weight of the object you hang on the perch
+  * `Terminal weight`: The 'constant' weight value shown in the terminal
 5. Save the file
 6. Reboot the Raspberry Pi
 

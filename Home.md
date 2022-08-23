@@ -2,8 +2,9 @@ Welcome to the station wiki!
 
 Here you will get to know, how to build the station on your own!
 
-# Last steps / dont forget to include
-
-* Seal microphone with mounting adhesive
-* Fixate flex cable 
-* Sensors to the outside and screw them to bottom
+## Steps
+### 1. [Materials and Preparations](github.com/Birdiary/station/wiki/Materials)
+### 2. [Build the casing](https://github.com/Birdiary/station/wiki/Building-Casing) 
+### 3. [Wire electrics](github.com/Birdiary/station/wiki/Electronic-components)
+### 4. [Install software](https://github.com/Birdiary/station/wiki/Installation)
+### 5. [Last steps](https://github.com/Birdiary/station/wiki/Last-steps)

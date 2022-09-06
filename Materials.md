@@ -92,8 +92,14 @@ In this step you will add a hole to put cables through it and a hole to attach t
 Drill two holes in the back panel, where you want to attach the mount (e.g. bolt loop) later.
 
 ## Prepare hole for strain gauge
+Cut or drill a hole in the middle of one of the bars, to fit the strain gauge through it. 
 
-TODO
+Dimensions: min. 15 x 15 mm
+
+Result:
+
+<img src="https://user-images.githubusercontent.com/46532815/188636436-ee4f5d6d-9192-49a8-9143-3bf7ac9239c1.jpg" width="400">
+
 
 ## Building the perch
 

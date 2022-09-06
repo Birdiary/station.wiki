@@ -17,7 +17,7 @@
 | Filament for 3D print | | e.g. [3DJake](https://www.3djake.de/extrudr/green-tec-pro-carbon?sai=5263) |
 | Wood, multiplex plate 9 mm | ~ 0,5 m² | [Hornbach](https://www.hornbach.de/shop/Multiplexplatte-Birke-BB-WG-1250x2500x9-mm-Zuschnitt-online-reservierbar/7141310/artikel.html) |
 | Wood for perch 12 mm thick | ~ 20 cm | [Hornbach](https://www.hornbach.de/shop/Riffelstab-Konsta-Buche-roh-12-mm-L1000-mm/5485769/artikel.html) |
-| M2 x 6 bolt (optional) | 2 | [Distrelec](https://www.distrelec.de/de/kreuzschlitzschrauben-maschine-flachkopf-phillips-ph1-m2-6mm-packung-100-stueck-rnd-components-rnd-610-00443/p/30172678)|
+| M2 x 5 bolt (optional) | 2 | [Conrad](https://www.conrad.de/de/p/toolcraft-888673-zylinderschrauben-m2-5-mm-schlitz-din-84-stahl-verzinkt-1-st-888673.html)|
 | bolt to screw the mount, e.g. M4 (depending on the mount) + nut | 2 | [Hornbach](https://www.hornbach.de/shop/Linsenkopfschraube-m-Kreuzschlitz-DIN-7985-4x20-mm-Edelstahl-A2-100-Stueck/5217746/artikel.html) | 
 | M5 x 20 bolt | 1 | [Hornbach](https://www.hornbach.de/shop/Linsenkopfschraube-4-8-m-Kreuzschlitz-DIN-7985-5x20-mm-galv-verzinkt-100-Stueck/3831276/artikel.html)|
 | M5 washer | 4 | [Hornbach](https://www.hornbach.de/shop/Unterlegscheibe-DIN-125-5-3-mm-Edelstahl-A2-100-Stueck/3836693/artikel.html)|

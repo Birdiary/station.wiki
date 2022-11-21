@@ -40,6 +40,8 @@ Solder the pin strip to the weight sensor on the side with 4 ports. On the side 
 
 ![Raspberry Pi Wiring](https://user-images.githubusercontent.com/46532815/203110033-0c2290fc-0fe1-4678-b231-e262f7d97016.png)
 
+&copy; Andreas Eilers
+
 Please have a look below for more detailed descriptions of the wiring of the individual components.
 
 ## Camera

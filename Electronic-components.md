@@ -36,6 +36,12 @@ Solder the pin strip to the weight sensor on the side with 4 ports. On the side 
 ## Raspberry Pi pins
 ![Raspberry Pi Pins](https://www.raspberrypi-spy.co.uk/wp-content/uploads/2012/06/Raspberry-Pi-GPIO-Header-with-Photo-768x512.png)
 
+## Connections
+
+![Raspberry Pi Wiring](https://user-images.githubusercontent.com/46532815/203110033-0c2290fc-0fe1-4678-b231-e262f7d97016.png)
+
+Please have a look below for more detailed descriptions of the wiring.
+
 ## Camera
 Connect the other side of the camera flex cable to the camera port on the Raspberry Pi.
 
